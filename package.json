@@ -1,0 +1,21 @@
+{
+  "name": "@primalabs/pi-provider",
+  "version": "0.1.0",
+  "description": "PrimaLabs as a model provider in pi: Kimi K3.1 Pro and other open models on an OpenAI-compatible API",
+  "keywords": ["pi-package"],
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PrimaLabs-AI/pi-provider-primalabs.git"
+  },
+  "homepage": "https://github.com/PrimaLabs-AI/pi-provider-primalabs#readme",
+  "files": ["extensions", "README.md", "LICENSE"],
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": ["./extensions/primalabs.ts"]
+  }
+}
