@@ -1,5 +1,5 @@
 {
-  "name": "@primalabs/pi-provider",
+  "name": "@primalabs-ai/pi-provider",
   "version": "0.1.0",
   "description": "PrimaLabs as a model provider in pi: Kimi K3.1 Pro and other open models on an OpenAI-compatible API",
   "keywords": ["pi-package"],

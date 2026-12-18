@@ -5,7 +5,7 @@ Use PrimaLabs serverless models (Kimi K3.1 Pro and more) as a model provider in 
 
 ## Install
 
-    pi install npm:@primalabs/pi-provider
+    pi install npm:@primalabs-ai/pi-provider
 
 ## Set up
 
